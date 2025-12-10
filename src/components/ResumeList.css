@@ -1,0 +1,59 @@
+.resume-container {
+  background-color: white;
+  padding: 30px 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 900px; 
+  max-width: 90%;
+}
+
+.resume-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.resume-controls {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  flex-grow: 1;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.add-button {
+  background-color: #5d5dff; 
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.add-button:hover {
+  background-color: #4a4aef;
+}
+
+.resume-count {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.empty-message {
+  text-align: center;
+  color: #999;
+  padding: 50px 0;
+  border: 1px dashed #ddd;
+  border-radius: 6px;
+}
