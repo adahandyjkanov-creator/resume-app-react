@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/adahandyjkanov-creator/resume-app-react.git/static/css/main.317360ae.css",
+    "main.js": "/adahandyjkanov-creator/resume-app-react.git/static/js/main.9099e05b.js",
+    "index.html": "/adahandyjkanov-creator/resume-app-react.git/index.html",
+    "main.317360ae.css.map": "/adahandyjkanov-creator/resume-app-react.git/static/css/main.317360ae.css.map",
+    "main.9099e05b.js.map": "/adahandyjkanov-creator/resume-app-react.git/static/js/main.9099e05b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.317360ae.css",
+    "static/js/main.9099e05b.js"
+  ]
+}
